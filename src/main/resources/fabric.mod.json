@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nightvisionmod",
+  "version": "1.0.0",
+  "name": "NightVisionMod",
+  "description": "Night vision potion override Fabric mod.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.nightvisionmod.client.NightvisionmodClient"
+    ]
+  },
+  "mixins": [
+    "nightvisionmod.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "fabricloader": ">=0.19.1",
+    "java": ">=25",
+    "minecraft": "*"
+  }
+}

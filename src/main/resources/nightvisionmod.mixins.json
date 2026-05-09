@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.nightvisionmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AltModelBlockRendererImplMixin",
+    "CatCollarLayerMixin",
+    "FluidRendererMixin",
+    "HorseMarkingLayerMixin",
+    "LevelRendererMixin",
+    "LightmapRenderStateExtractorMixin",
+    "LivingEntityRendererMixin",
+    "ModelMixin",
+    "ModelPartAccessor",
+    "TropicalFishPatternLayerMixin",
+    "TropicalFishRendererMixin",
+    "WolfCollarLayerMixin",
+    "WolfRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
